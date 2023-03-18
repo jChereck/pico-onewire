@@ -255,7 +255,7 @@ void One_wire::match_rom(rom_address_t &address) {
 			onewire_byte_out(address.rom[i]);
 		}
 	} else {
-		printf("match_rom failed\n");
+		//printf("match_rom failed\n");
 	}
 }
 
